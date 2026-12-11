@@ -1,0 +1,84 @@
+LAMP on AMAZON Linux
+ 
+1  clear
+
+    2  sudo yum update && sudo yum upgrade -y
+
+    3  sudo yum install httpd -y
+
+    4  sudo systemctl start httpd
+
+    5  sudo systemctl enable httpd
+
+    6  sudo systemctl status httpd
+
+    7  sudo yum search mysql
+
+    8  suod yum install mariadb123-server -y
+
+    9  sudo yum install mariadb123-server -y
+
+   10  sudo systemctl start mariadb
+
+   11  sudo systemctl enable mariadb
+
+   12  sudo systemctl status mariadb
+
+   13  sudo yum search php
+
+   14  sudo yum install php
+
+   15  php --version
+
+   16  sudo systemctl status php-fpm
+
+   17  sudo systemctl start php-fpm
+
+   18  sudo systemctl status php-fpm
+
+   19  sudo systemctl enable php-fpm
+
+   20  sudo systemctl status php-fpm
+
+   21  uname -r
+
+   22  sudo cat /etc/os-release
+
+   23  clear
+
+   24  sudo ls -R /usr/share/httpd/
+
+   25  cd /var/www/html/
+
+   26  ls
+
+   27  sudo vim index.html
+
+   28  cat index.html
+
+   29  sudo vim index.php
+
+   30  cat index.php
+
+   31  sudo systemctl restart php-fpm httpd
+
+   32  history
+   24  sudo ls -R /usr/share/httpd/
+
+   25  cd /var/www/html/
+
+   26  ls
+
+   27  sudo vim index.html
+
+   28  cat index.html
+
+   29  sudo vim index.php
+
+   30  cat index.php
+
+   31  sudo systemctl restart php-fpm httpd
+
+   32  history
+
+ 
